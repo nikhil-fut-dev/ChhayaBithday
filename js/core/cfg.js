@@ -203,16 +203,13 @@
       .filter(function (e) {
         return e && e.src;
       });
-    var n = p.photos != null ? Math.max(0, Math.min(12, p.photos)) : null;
+    var n =
+      p.photos != null ? Math.max(0, Math.floor(Number(p.photos) || 0)) : null;
     if (p.shapes) return shapes(n === null ? 8 : n);
     if (n !== null) {
       var cyc = [];
       for (var i = 0; i < n && src.length; i++) cyc.push(src[i % src.length]);
       src = cyc;
-    }
-    if (src.length > 12) {
-      pending.push(["tooManyPhotos", {}]);
-      src = src.slice(0, 12);
     }
     return src;
   }

@@ -246,7 +246,12 @@
         cc.classList.toggle(STEP, fit[tallest]);
       } else cc.setAttribute("hidden", "");
       if (
-        BDAY.ui.fill(cn, "projector.counter", { n: 12, total: 12 }, { n: "b" })
+        BDAY.ui.fill(
+          cn,
+          "projector.counter",
+          { n: 1, total: Math.max(1, BDAY.photos.count()) },
+          { n: "b" },
+        )
       )
         cn.removeAttribute("hidden");
       /* the grid's tracks are fixed, so this is the dock's tallest state whichever controls are showing */
