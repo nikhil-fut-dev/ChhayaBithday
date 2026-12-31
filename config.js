@@ -27,14 +27,55 @@ window.BDAY_CONFIG = {
 
   /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
   // Every photo is shown whole, never cropped. "caption" is optional: "" = none.
-  // Only photo1.jpg and photo2.jpg are listed: photo3.jpg to photo5.jpg in the
+  // Only per and per.png are listed: photo3.png to photo5.png in the
   // folder are copies of them. To add a photo, put it in assets/images, copy the
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    // { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/per01.png", caption: "" },
+    { src: "assets/images/per02.png", caption: "" },
+    { src: "assets/images/per03.png", caption: "" },
+    { src: "assets/images/per04.png", caption: "" },
+    { src: "assets/images/per05.png", caption: "" },
+    { src: "assets/images/per06.png", caption: "" },
+    { src: "assets/images/per07.png", caption: "" },
+    { src: "assets/images/per08.png", caption: "" },
+    { src: "assets/images/per1.png", caption: "" },
+    { src: "assets/images/per2.png", caption: "" },
+    { src: "assets/images/per3.png", caption: "" },
+    { src: "assets/images/per4.png", caption: "" },
+    { src: "assets/images/per5.png", caption: "" },
+    { src: "assets/images/per6.png", caption: "" },
+    { src: "assets/images/per7.png", caption: "" },
+    { src: "assets/images/per8.png", caption: "" },
+    { src: "assets/images/per9.png", caption: "" },
+    { src: "assets/images/per10.png", caption: "" },
+    { src: "assets/images/per11.png", caption: "" },
+    { src: "assets/images/per12.png", caption: "" },
+    { src: "assets/images/per13.png", caption: "" },
+    { src: "assets/images/per14.png", caption: "" },
+    { src: "assets/images/per15.png", caption: "" },
+    { src: "assets/images/per16.png", caption: "" },
+    { src: "assets/images/per17.png", caption: "" },
+    { src: "assets/images/per18.png", caption: "" },
+    { src: "assets/images/per19.png", caption: "" },
+    { src: "assets/images/per20.png", caption: "" },
+    { src: "assets/images/per21.png", caption: "" },
+    { src: "assets/images/per22.png", caption: "" },
+    { src: "assets/images/per23.png", caption: "" },
+    { src: "assets/images/per24.png", caption: "" },
+    { src: "assets/images/per25.png", caption: "" },
+    { src: "assets/images/per26.png", caption: "" },
+    { src: "assets/images/per27.png", caption: "" },
+    { src: "assets/images/per28.png", caption: "" },
+    { src: "assets/images/per29.png", caption: "" },
+    { src: "assets/images/per30.png", caption: "" },
+    { src: "assets/images/per31.png", caption: "" },
+    { src: "assets/images/per32.png", caption: "" },
+    { src: "assets/images/per33.png", caption: "" },
+    { src: "assets/images/per34.png", caption: "" },
+    
+    // { src: "assets/images/photo3.png", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
