@@ -1,7 +1,7 @@
 {
   "name": "birthday",
   "version": "3.0.0",
-  "description": "Your Name in Lights: a phone-first birthday surprise in plain HTML, CSS and JavaScript. Edit config.js, open index.html. No build step; npm is only an optional local server.",
+  "description": "Birthday of My Mdm...!",
   "main": " ",
   "scripts": {
     "server-node": "http-server -p 8081"
@@ -13,7 +13,7 @@
   "keywords": [
     "Birthday"
   ],
-  "author": "Ayush Sharma",
+  "author": "Nikhil Kumar",
   "license": "WTFPL",
   "bugs": {
     "url": "https://github.com/ayusharma/birthday/issues"

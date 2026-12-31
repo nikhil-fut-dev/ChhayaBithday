@@ -1,21 +1,4 @@
-/* =========================================================================
-   config.js  ·  "Your Name in Lights"  ·  Birthday-Website V3
-   -------------------------------------------------------------------------
-   EVERYTHING you can change lives in this one file: her name, your photos,
-   the song, your message and every word on the screen. You never need to
-   touch any other file.
 
-   How to edit safely (no coding needed):
-   1. Change only the words between the quote marks "like this".
-      Apostrophes are fine inside them:  "I'm here"  works.
-   2. Keep the commas at the ends of lines exactly where they are.
-   3. Your message (part 7) sits between two backticks  `  ...  `
-      Type it line by line. Leave ONE empty line to start a new card.
-      Never type a backtick inside it.
-   4. Save, then open  index.html?preview  in your browser. It skips the
-      countdown and lists "rehearsal notes" if anything needs fixing.
-   5. Lines that start with // are notes for you. The page ignores them.
-   ========================================================================= */
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
