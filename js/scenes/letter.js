@@ -1,7 +1,3 @@
-/* js/scenes/letter.js · the read-it-all letter (SPEC 2.6 "The letter overlay", 6.6.4 item 4, 7.6).
-   Registers the global actions read-all, save-letter and close-letter, fills the .overlay frame
-   that ui.js owns, and draws "Save it as a picture": a 1080 px PNG of text only (never images,
-   so the canvas is never tainted on file://). Package cue-cards-and-letter. */
 (function (BDAY) {
   'use strict';
   var WIDTH = 1080, MAX_H = 15000, broken = false, view = null;
